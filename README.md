@@ -128,9 +128,11 @@ the **+** menu. Once it's added, it works in the phone app too.
 
 ### ChatGPT
 
-On a Business, Enterprise or Edu workspace, open **Plugins** on chatgpt.com, click **+**, then **Add custom MCP
-server**. Name it Kove, paste the address as the Server URL, choose **OAuth**, then **I understand and want to
-continue** and **Create as a plugin**. On Pro a custom server can only read, and Plus, Go and the free plan can't add one.
+Works on every plan, the free one included. Paste this into a chat on chatgpt.com:
+`Set up Kove: add the remote MCP server https://app.kovejournal.com/mcp`. ChatGPT sets Kove up as a plugin. Or
+add it by hand: open **Plugins** on chatgpt.com, click **+**, then **Add custom MCP server**. Name it Kove, paste
+the address as the Server URL, choose **OAuth**, then **I understand and want to continue** and **Create as a
+plugin**.
 
 ### Grok
 

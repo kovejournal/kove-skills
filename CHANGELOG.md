@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.4
+
+- The README's ChatGPT steps: Kove works on every plan, the free one included; paste one message into a chat and
+  ChatGPT sets it up as a plugin.
+- No skill changed.
+
 ## 1.2.3
 
 - The README links Kove's listing on Glama.
