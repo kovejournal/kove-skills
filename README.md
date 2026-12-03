@@ -27,23 +27,24 @@
   </picture>
 </p>
 
-## Connect Kove in one message
+## Quick start
 
-Paste this into your assistant:
+1. Paste this into your assistant:
 
-```text
-Set up Kove: add the remote MCP server https://app.kovejournal.com/mcp
-```
+   ```text
+   Set up Kove: add the remote MCP server https://app.kovejournal.com/mcp
+   ```
 
-Your assistant adds Kove and opens Kove's sign-in in your browser. Sign in or create an account, press **Allow**,
-and you're set. There is no key to paste, and the first 30 days are free.
+   If your assistant can't change its own settings, add the address yourself as a custom connector or MCP server.
+   The [steps for each app](#add-kove-to-your-app) are below.
 
-If your assistant can't change its own settings, add the address yourself as a custom connector or MCP server.
-The [steps for each app](#add-kove-to-your-app) are below.
+   ```text
+   https://app.kovejournal.com/mcp
+   ```
 
-```text
-https://app.kovejournal.com/mcp
-```
+2. Kove's sign-in opens in your browser. Sign in or create an account, press **Allow**, and you're set. There is
+   no key to paste, and the first 30 days are free.
+3. Tell your assistant what you ate, how you trained or how you slept. [What to say](#what-to-say) has examples.
 
 <p align="center">
   <picture>

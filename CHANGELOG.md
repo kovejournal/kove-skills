@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.5
+
+- The README opens with a quick start: the message to paste, the sign-in, then what to tell your assistant.
+- Each release now also appears under Releases on GitHub, with its notes from the changelog.
+- The MCP Registry entry moves to 1.0.3 and shows Kove's icon. Kove's server is at the same address.
+- No skill changed.
+
 ## 1.2.4
 
 - The README's ChatGPT steps: Kove works on every plan, the free one included; paste one message into a chat and

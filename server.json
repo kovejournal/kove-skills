@@ -3,8 +3,20 @@
   "name": "com.kovejournal/kove",
   "title": "Kove Journal",
   "description": "Private health journal for your AI assistant: food looked up, calories added up, workouts, sleep.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://kovejournal.com/connect/",
+  "icons": [
+    {
+      "src": "https://kovejournal.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://kovejournal.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/kovejournal/kove-skills",
     "source": "github"
