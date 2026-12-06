@@ -129,11 +129,14 @@ the **+** menu. Once it's added, it works in the phone app too.
 
 ### ChatGPT
 
-Works on every plan, the free one included. Paste this into a chat on chatgpt.com:
-`Set up Kove: add the remote MCP server https://app.kovejournal.com/mcp`. ChatGPT sets Kove up as a plugin. Or
-add it by hand: open **Plugins** on chatgpt.com, click **+**, then **Add custom MCP server**. Name it Kove, paste
-the address as the Server URL, choose **OAuth**, then **I understand and want to continue** and **Create as a
-plugin**.
+Works on every plan, the free one included. Kove is in ChatGPT's plugins as
+[Kove Journal](https://chatgpt.com/plugins/plugin_asdk_app_6afdc4dc03b08191853579be5ba97b30): open **Plugins**, find Kove Journal, install it and press **Connect**, then sign in to
+Kove and press **Allow**. In a new chat, type **@** and pick Kove Journal.
+
+Or paste this into a chat on chatgpt.com: `Set up Kove: add the remote MCP server https://app.kovejournal.com/mcp`,
+and ChatGPT sets Kove up as a plugin. You can also add it by hand: open **Plugins** on chatgpt.com, click **+**,
+then **Add custom MCP server**. Name it Kove, paste the address as the Server URL, choose **OAuth**, then
+**I understand and want to continue** and **Create as a plugin**.
 
 ### Grok
 

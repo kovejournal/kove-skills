@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.6
+
+- Kove is in ChatGPT's plugins as Kove Journal. The README's ChatGPT steps start there; pasting one message
+  into a chat still works too.
+- No skill changed.
+
 ## 1.2.5
 
 - The README opens with a quick start: the message to paste, the sign-in, then what to tell your assistant.
