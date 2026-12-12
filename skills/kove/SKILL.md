@@ -148,6 +148,17 @@ tell them where it is in the app.
 - **A limit**: 10 pattern searches a day (shared with the app), 10 new fields and 40 new exercises a day, 20
   lookups of new products by barcode an hour, 300 writes a day per connection. Say so and stop; do not retry
   in a loop.
+- **Kove did not run this call**: Kove was still busy with your earlier calls, or this connection reached its calls
+  for the minute. Nothing from that call was written. Wait the seconds it names and send it again; send a long run
+  of writes one after another, each after the last one answered.
+
+## Reporting a problem to Kove
+
+When Kove fails in a way that looks like a bug (an error, a refusal that seems wrong), or the person wants to tell
+Kove's developer something, offer to report it. Draft a few plain lines in their language (what they did, what
+happened, what they expected), show them the exact text, and call `report_problem` with it only after they say yes.
+Kove adds your name, the app version and their email address so the developer can answer; a copy appears in your
+thread in Kove. Up to 5 a day.
 
 ## More
 

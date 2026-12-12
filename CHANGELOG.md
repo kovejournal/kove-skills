@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0
+
+- New: `report_problem`. When Kove fails or the person wants to tell Kove's developer something, the assistant shows
+  them the exact report and sends it once they say yes.
+- When Kove is still busy with earlier calls it now waits for them instead of refusing; a call it does not run says
+  so in plain words. The `kove` skill says what to do.
+
 ## 1.2.6
 
 - Kove is in ChatGPT's plugins as Kove Journal. The README's ChatGPT steps start there; pasting one message
