@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1
+
+- The Kove app's Settings tab is now called You. The README and the `kove` skill send people to You › Account and
+  You for their connections and for what Kove remembers. No tool changed.
+
 ## 1.3.0
 
 - New: `report_problem`. When Kove fails or the person wants to tell Kove's developer something, the assistant shows

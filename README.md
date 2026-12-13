@@ -228,7 +228,7 @@ Skills. The skills are plain text: nothing in this repository runs on your compu
 - What your assistant reads from Kove goes to the company that runs the assistant, under your agreement with
   them, and may be outside the EU. Whether they keep it or train on it depends on their terms and your settings.
 - You choose read or read and write when you connect. Kove emails you when an assistant is connected, and
-  Settings › Account in the app lists every connection with Disconnect. A password reset disconnects every
+  You › Account in the app lists every connection with Disconnect. A password reset disconnects every
   assistant.
 - Your assistant can ask for a full copy of your data. Nothing is sent until you approve it in the Kove app, each
   time, and your pictures go only if you tick them.

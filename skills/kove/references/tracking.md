@@ -67,5 +67,5 @@ calories 5). It logs nothing now. Changing or deleting one is done in the app.
 
 `remember` adds lasting facts to what Kove remembers about them: a preference, an allergy, an injury, a routine,
 a condition they are keeping an eye on. Only what they told you and would want kept, never a day's numbers.
-Kove's own chat reads it every turn. `remember` only adds: they edit or remove a note in the app, in Settings.
+Kove's own chat reads it every turn. `remember` only adds: they edit or remove a note in the app, in You.
 Mention in a few words that you noted it.
