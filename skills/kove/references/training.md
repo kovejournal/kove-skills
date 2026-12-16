@@ -14,6 +14,9 @@
 ```
 
 - "3x8 at 60 kg" is three sets of 8 at 60. Write what they did, set by set, when they tell you.
+- **Warm-up sets** go in `warmups` on that movement, never in `sets`: `{ "name": "squat", "warmups": [ { "weight_kg":
+  20, "reps": 10 }, { "weight_kg": 40, "reps": 5 } ], "sets": [ ... ] }`. Kove keeps them apart, so they never count
+  as working sets.
 - Use the person's units: `weight_lb` and `distance_mi` exist for an imperial account.
 - The name is the movement as they said it, in any language: Kove matches it to its library and to their own
   exercises. For an unusual movement, `search_exercises` first and use the name it gives.
@@ -36,7 +39,7 @@
 
 - `save_plan` without `plan` creates one: `name`, an optional `description` (how to run it, in markdown), and
   `exercises` with their targets (`sets`, `reps`, `weight_kg`, `minutes`, `seconds`, `distance_km`, `rest_sec`,
-  `note`).
+  `note`), and `warmups` when the person does warm-up sets before the working ones (lightest first, at most 6).
 - With `plan` (its id or name) it changes one: exercises sent are added, or changed if already in it.
   **Leaving an exercise out never removes it.** To remove one, name it in `remove_exercises`.
 - Logged sets are never touched by a plan change.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0
+
+- New: `how_kove_works`. Where something is in the Kove app and how to do it, in the person's language. The `kove`
+  skill says to call it before telling someone where anything is in Kove, and to name only what it returns.
+- Warm-up sets: `log_workout` and `save_plan` take an optional `warmups` list on a movement, and `get_plan` and
+  `get_workouts` return them. Kove keeps them apart from the working sets. The `kove` skill's training reference
+  says how to send them.
+
 ## 1.3.1
 
 - The Kove app's Settings tab is now called You. The README and the `kove` skill send people to You › Account and

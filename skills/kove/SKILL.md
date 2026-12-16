@@ -139,6 +139,10 @@ editing a logged workout set; editing or removing what Kove remembers (`remember
 account, billing and sign-in. Say so plainly and offer the `open_in_kove` link of a related result, or
 tell them where it is in the app.
 
+When they ask where something is in the Kove app, how to do something there, or whether Kove can do something,
+call `how_kove_works` with their question and answer from it in a sentence or two, with the path it gives. Name
+only places it returns; when it finds nothing, Kove does not do that.
+
 ## When Kove says no
 
 - **No write tools**: the connection was allowed to read only, so `log_meal`, `find_patterns` and every other
