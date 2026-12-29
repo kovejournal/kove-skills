@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0
+
+- A weight for each set in a plan: `save_plan` takes an optional `set_targets` list on an exercise, for sets that
+  differ (60, 65, 70 kg). The `kove` and `kove-training-plan` skills say when to send it.
+
 ## 1.4.0
 
 - New: `how_kove_works`. Where something is in the Kove app and how to do it, in the person's language. The `kove`

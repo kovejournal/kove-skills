@@ -46,6 +46,7 @@ Save a lasting answer (an injury, the equipment they have) with `remember` once 
 
 - `save_plan` for each session: `name`, a `description` (how to run it and how to progress, in a few lines of
   markdown), and the `exercises`.
+- When an exercise's sets differ (60, 65, 70 kg), send `set_targets`, every set with its weight and reps.
 - Tell them in one sentence what was saved, and that each plan runs in the Kove app at the gym as a checklist
   with a rest timer. Offer a reminder on their training days (`set_reminder`, with `days` by name: `["monday", "thursday"]`).
 

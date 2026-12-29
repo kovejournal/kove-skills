@@ -40,6 +40,18 @@
 - `save_plan` without `plan` creates one: `name`, an optional `description` (how to run it, in markdown), and
   `exercises` with their targets (`sets`, `reps`, `weight_kg`, `minutes`, `seconds`, `distance_km`, `rest_sec`,
   `note`), and `warmups` when the person does warm-up sets before the working ones (lightest first, at most 6).
+- **Sets that differ** (60, 65, 70 kg; a top set and back-offs) go in `set_targets`: every working set in order, each
+  with its weight and reps. It replaces them all, so to change one set read the plan with `get_plan` and send the
+  whole list. On an exercise whose sets differ, a single `weight_kg` or `reps` makes every set the same. When the
+  sets are the same, use `sets`, `reps` and `weight_kg`.
+
+```json save_plan
+{ "plan": "Push", "exercises": [
+  { "name": "bench press", "set_targets": [
+    { "weight_kg": 60, "reps": 8 }, { "weight_kg": 65, "reps": 8 }, { "weight_kg": 70, "reps": 8 }
+  ] }
+] }
+```
 - With `plan` (its id or name) it changes one: exercises sent are added, or changed if already in it.
   **Leaving an exercise out never removes it.** To remove one, name it in `remove_exercises`.
 - Logged sets are never touched by a plan change.
