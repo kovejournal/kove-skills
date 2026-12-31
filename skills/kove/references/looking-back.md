@@ -41,9 +41,9 @@ Do not decide that from a handful of days you read. Kove tests it against chance
 Say it plainly: "On days you wrote about pizza, you slept about 40 minutes less" is a finding that holds;
 "pizza ruins your sleep" is a claim Kove never makes.
 
-## Keeping a reading on Insights
+## Keeping a reading in Journal
 
-After they agree, `add_insights_card` puts a card on their Insights page, which Kove recomputes from their record:
+After they agree, `add_insights_card` puts a card in their Journal in Kove, which Kove recomputes from their record:
 
 - `trend` or `summary` of `fields` (or one `exercise` with its `metric`: weight, reps, distance, time, hold,
   volume, orm);

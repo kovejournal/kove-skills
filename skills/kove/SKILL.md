@@ -134,7 +134,7 @@ For an ordinary question, use the read tools ([looking back](references/looking-
 
 ## What stays in the Kove app
 
-Deleting a field, a saved food, a plan, a reminder, a quick-add button or an Insights card; renaming a field;
+Deleting a field, a saved food, a plan, a reminder, a quick-add button or a card in Journal; renaming a field;
 editing a logged workout set; editing or removing what Kove remembers (`remember` only adds); pictures; the
 account, billing and sign-in. Say so plainly and offer the `open_in_kove` link of a related result, or
 tell them where it is in the app.
@@ -169,4 +169,4 @@ thread in Kove. Up to 5 a day.
 - [Food: amounts, products, labels, saved foods, corrections](references/food.md)
 - [Training: sets, history, plans, progression](references/training.md)
 - [Tracking something new: fields, goals, reminders, templates, memory](references/tracking.md)
-- [Looking back: exact figures, comparisons, patterns, Insights cards](references/looking-back.md)
+- [Looking back: exact figures, comparisons, patterns, cards in Journal](references/looking-back.md)

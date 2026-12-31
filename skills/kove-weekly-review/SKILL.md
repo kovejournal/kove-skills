@@ -51,7 +51,7 @@ Short, in their language, in this shape:
    112 g, target 130 g").
 3. **Training**: sessions, and any movement that moved ("bench press: 62.5 kg x 8, up from 60 kg x 8").
 4. **What held, if anything** (from step 3).
-5. **One offer**: a card on their Insights page (`add_insights_card`, when the connection can write) for the
+5. **One offer**: a card in their Journal in Kove (`add_insights_card`, when the connection can write) for the
    thing they seem to care about, a goal to revisit, or nothing.
 
 Never grade the week: no "great week", "on track", "slipped", streaks or scores, no praise and no warnings. A

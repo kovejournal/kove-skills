@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.1
+
+- The pictures in the README show Kove's cards as they are drawn now: a tile per number, the meal with its foods.
+- Kept readings live in Journal in the Kove app, so the skills and the README say Journal instead of Insights. No
+  tool changed.
+
 ## 1.5.0
 
 - A weight for each set in a plan: `save_plan` takes an optional `set_targets` list on an exercise, for sets that

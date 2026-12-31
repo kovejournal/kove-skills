@@ -88,13 +88,13 @@ everything you track, including the day before and the day after.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/patterns-dark.png">
-    <img src="assets/patterns-light.png" width="800" alt="Asked what is different about headache days, the assistant reports what Kove tested: on the 14 headache days of 80, you slept about an hour less and drank less water (both hold), late coffee is worth watching, and training days and alcohol show nothing. Beside it, Kove's Insights page shows the same comparison, headache days against other days, marked as correlation, not causation.">
+    <img src="assets/patterns-light.png" width="800" alt="Asked what is different about headache days, the assistant reports what Kove tested: on the 27 headache days of 167, you slept about an hour less and drank less water (both hold), late coffee is worth watching, and training days and alcohol show nothing. Beside it, Kove's Patterns page shows the same finding: 6 hours of sleep on headache days, 7.1 on the others.">
   </picture>
 </p>
 
 A pattern means two kinds of days that differ. It doesn't mean one causes the other, and Kove never says it
 does. On a short record Kove is careful, and the longer you log, the more it can tell you. The patterns you want
-to follow stay on your Insights page in Kove.
+to follow stay in Journal, beside your own charts.
 
 ## Why Kove, and not just your assistant
 
